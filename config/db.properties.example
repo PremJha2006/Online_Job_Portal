@@ -1,0 +1,28 @@
+# =====================================================================
+# CareerPulse External Database & Application Configuration Template
+# =====================================================================
+# Copy this file to config/db.properties (which is excluded via .gitignore)
+# OR set the corresponding environment variables:
+#   JOBPORTAL_DB_URL
+#   JOBPORTAL_DB_USER
+#   JOBPORTAL_DB_PASSWORD
+#   JOBPORTAL_DB_POOL_SIZE
+#   JOBPORTAL_UPLOAD_DIR
+#   JOBPORTAL_PORT
+# =====================================================================
+
+# Option 1: Embedded H2 File Database (Default zero-setup SQL mode)
+db.url=jdbc:h2:file:./data/jobportal;MODE=MySQL;DB_CLOSE_DELAY=-1
+db.user=
+db.password=
+db.poolSize=8
+
+# Option 2: External MySQL Server (Uncomment and supply local credentials)
+# db.url=jdbc:mysql://localhost:3306/careerpulse_db?useSSL=true&serverTimezone=UTC
+# db.user=your_mysql_username
+# db.password=your_mysql_password
+# db.poolSize=10
+
+# File Storage & Server
+uploads.dir=uploads
+server.port=8080
