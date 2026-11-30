@@ -1,0 +1,8 @@
+"C:/Users/Shivendra Sharma/.gemini/antigravity/scratch/online-job-portal-java/src/test/java/com/jobportal/ApiAndSwingIntegrationTest.java"
+"C:/Users/Shivendra Sharma/.gemini/antigravity/scratch/online-job-portal-java/src/test/java/com/jobportal/AuthorizationServiceTest.java"
+"C:/Users/Shivendra Sharma/.gemini/antigravity/scratch/online-job-portal-java/src/test/java/com/jobportal/DatabaseAndWorkflowTest.java"
+"C:/Users/Shivendra Sharma/.gemini/antigravity/scratch/online-job-portal-java/src/test/java/com/jobportal/MessagingAndBackgroundTaskTest.java"
+"C:/Users/Shivendra Sharma/.gemini/antigravity/scratch/online-job-portal-java/src/test/java/com/jobportal/PasswordUtilTest.java"
+"C:/Users/Shivendra Sharma/.gemini/antigravity/scratch/online-job-portal-java/src/test/java/com/jobportal/ProviderApplicationWorkflowTest.java"
+"C:/Users/Shivendra Sharma/.gemini/antigravity/scratch/online-job-portal-java/src/test/java/com/jobportal/ResumeServiceTest.java"
+"C:/Users/Shivendra Sharma/.gemini/antigravity/scratch/online-job-portal-java/src/test/java/com/jobportal/TestConsoleRunner.java"
